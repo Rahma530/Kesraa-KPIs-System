@@ -49,23 +49,31 @@ It is completely separate from **Agency-Management-System** (different repo, dat
 
 ## Employees (only these 7 need accounts)
 
+Real names, authoritative emails, and the Auth UID note for Shahd are kept **out of
+this public repo** in `CLAUDE.local.md` (git-ignored — never committed, never pushed).
+Read that file for the actual roster before doing any invite/recovery/account work.
+
+Placeholder shape (do not use these values — they are not real):
+
 | Name | Role | Employee ID | Email (authoritative) |
 |---|---|---|---|
-| Reda Fathy | CEO / ADMIN | `emp-reda` | `Redaf3941@gmail.com` |
-| Toqa Osama | HEAD_TECHNICAL + ADMIN | `emp-toqa` | `headtechnical@kesraa.com` |
-| Rahma Ehab | EMPLOYEE (job title: AI Engineer, dept-ai) | `emp-rahma-ai` | `ai.specialist@kesraa.com` |
-| Shahd Mohamed | TEAM_LEADER (AM) | `emp-shahd` | `shahd.mohamed.kesra@gmail.com` |
-| Mohamed Abo AlAtta | TEAM_LEADER (Media Buying) | `emp-aboalatta` | `medialeader@kesraa.com` |
-| Esraa Waleed | TEAM_LEADER (SEO) | `emp-esraa` | `esraa.seo.kesra@gmail.com` |
-| Noran Ayman | TEAM_LEADER (Social Media) | `emp-nouran` | `Social.kesra3@gmail.com` |
+| `<redacted — see CLAUDE.local.md>` | CEO / ADMIN | `emp-reda` | `<redacted>` |
+| `<redacted — see CLAUDE.local.md>` | HEAD_TECHNICAL + ADMIN | `emp-toqa` | `<redacted>` |
+| `<redacted — see CLAUDE.local.md>` | EMPLOYEE (job title: AI Engineer, dept-ai) | `emp-rahma-ai` | `<redacted>` |
+| `<redacted — see CLAUDE.local.md>` | TEAM_LEADER (AM) | `emp-shahd` | `<redacted>` |
+| `<redacted — see CLAUDE.local.md>` | TEAM_LEADER (Media Buying) | `emp-aboalatta` | `<redacted>` |
+| `<redacted — see CLAUDE.local.md>` | TEAM_LEADER (SEO) | `emp-esraa` | `<redacted>` |
+| `<redacted — see CLAUDE.local.md>` | TEAM_LEADER (Social Media) | `emp-nouran` | `<redacted>` |
 
-- Do not invent alternative emails.
+- Do not invent alternative emails — always read the real ones from `CLAUDE.local.md`.
 - `emp-nouran` spelling is the existing ID — do not "fix" it.
 - Supabase Auth stores emails lowercased; any email comparison must be case-insensitive.
 
 ### Shahd — current state, DO NOT REVERT
 
-- Auth UID `9b226bb7-bd15-4dec-83a0-d0a1dbacb4bc`, email corrected on the SAME Auth user (no duplicate), confirmed, `account_enabled = true`, `public.employees.email` corrected.
+- See `CLAUDE.local.md` for her Auth UID. Summary: email corrected on the SAME Auth
+  user (no duplicate), confirmed, `account_enabled = true`, `public.employees.email`
+  corrected.
 
 ## Rules
 
